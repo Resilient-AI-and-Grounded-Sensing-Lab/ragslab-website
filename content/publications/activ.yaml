@@ -1,0 +1,10 @@
+featured: true
+title: >-
+  ACTIV: Reducing Spatiotemporal Hallucinations in Video Language Models through Token Interventions
+authors: Hamidreza Yaghoubi Araghi, Parastoo Pilevar, Ritwik Gupta, Ming Lin
+venue: International Conference on Learning Representations (ICLR)
+year: 2027
+links:
+  - label: Paper
+    url: Coming soon
+image: /publications/activ.jpg
